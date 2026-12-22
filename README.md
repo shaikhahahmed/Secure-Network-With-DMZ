@@ -44,7 +44,7 @@ Extended ACLs were configured to enforce the following rules:
 | LAN to DMZ Servers | Allowed | Passed |
 
 # Screenshots
-The Screenshots folder contains:
+The following screenshots demonstrate the project:
 - `00-Network-Topology.png` – Final network topology.
 - `01-HTTP-Access-Success.png` – Successful HTTP access from WAN.
 - `02-WAN-Access-Blocked.png` – Blocked WAN access to internal resources.
